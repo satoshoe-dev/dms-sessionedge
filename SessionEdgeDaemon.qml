@@ -1,7 +1,7 @@
 // SessionEdge: session actions in a slim strip that slides in from a screen edge.
 //
-// The strip is a DankPopout, not a layer window of its own. In connected frame
-// mode a DankPopout registers with the frame (ConnectedModeState), and the frame
+// The strip is a DPopout, not a layer window of its own. In connected frame
+// mode a DPopout registers with the frame (ConnectedModeState), and the frame
 // draws its surface with the same outline, tone and slide motion as the other
 // popouts. A separate window could only imitate the colors and never lined up.
 //
@@ -16,6 +16,7 @@ import Quickshell.Wayland
 import qs.Common
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Item {
     id: daemon
@@ -306,7 +307,7 @@ Item {
     readonly property real popoutThickness: daemon.buttonSize + daemon.innerMargin + daemon.edgeMargin
     readonly property real popoutLength: daemon.actions.length * daemon.buttonSize + Math.max(0, daemon.actions.length - 1) * Theme.spacingXS + daemon.innerMargin * 2
 
-    DankPopout {
+    DPopout {
         id: popout
 
         layerNamespace: "dms:plugins:sessionEdge"
@@ -396,7 +397,7 @@ Item {
                                 }
                             }
 
-                            DankIcon {
+                            DIcon {
                                 anchors.centerIn: parent
                                 name: button.modelData.icon
                                 size: Theme.iconSize

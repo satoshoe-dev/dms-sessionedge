@@ -13,7 +13,7 @@
     },
     "settings": "./SessionEdgeSettings.qml",
     "icon": "power_settings_new",
-    "requires_dms": ">=1.6.1",
+    "requires_dms": ">=2.0.0",
     "permissions": [
         "settings_read",
         "settings_write",
