@@ -20,7 +20,7 @@ Suspender, Hibernar, Cerrar sesión, Reiniciar y Apagar requieren hacer clic y m
 
 ## Requisitos
 
-DankMaterialShell 1.6.1 o posterior. Debería funcionar en todos los compositores que admite DMS. Yo lo uso en niri.
+DankMaterialShell 2.0.0 o posterior. Debería funcionar en todos los compositores que admite DMS. Yo lo uso en niri.
 
 ## Instalación
 

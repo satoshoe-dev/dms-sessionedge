@@ -20,7 +20,7 @@ Suspender, Hibernar, Sair, Reiniciar e Desligar exigem clicar e segurar, com o m
 
 ## Requisitos
 
-DankMaterialShell 1.6.1 ou mais recente. Deve funcionar em todos os compositores que o DMS suporta. Eu uso no niri.
+DankMaterialShell 2.0.0 ou mais recente. Deve funcionar em todos os compositores que o DMS suporta. Eu uso no niri.
 
 ## Instalação
 

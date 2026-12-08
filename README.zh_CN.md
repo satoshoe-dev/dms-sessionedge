@@ -20,7 +20,7 @@
 
 ## 要求
 
-DankMaterialShell 1.6.1 或更高版本。它应该能在 DMS 支持的所有合成器上运行。我自己在 niri 上使用。
+DankMaterialShell 2.0.0 或更高版本。它应该能在 DMS 支持的所有合成器上运行。我自己在 niri 上使用。
 
 ## 安装
 

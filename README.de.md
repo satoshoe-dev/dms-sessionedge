@@ -20,7 +20,7 @@ Ruhemodus, Ruhezustand, Abmelden, Neustart und Ausschalten muss man anklicken un
 
 ## Voraussetzungen
 
-DankMaterialShell 1.6.1 oder neuer. Es sollte mit jedem Compositor laufen, den DMS unterstützt. Ich nutze es unter niri.
+DankMaterialShell 2.0.0 oder neuer. Es sollte mit jedem Compositor laufen, den DMS unterstützt. Ich nutze es unter niri.
 
 ## Installation
 

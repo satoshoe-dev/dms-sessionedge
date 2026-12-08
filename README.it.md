@@ -20,7 +20,7 @@ Sospendi, Iberna, Esci, Riavvia e Spegni richiedono di cliccare e tenere premuto
 
 ## Requisiti
 
-DankMaterialShell 1.6.1 o successivo. Dovrebbe funzionare con tutti i compositor supportati da DMS. Io lo uso su niri.
+DankMaterialShell 2.0.0 o successivo. Dovrebbe funzionare con tutti i compositor supportati da DMS. Io lo uso su niri.
 
 ## Installazione
 

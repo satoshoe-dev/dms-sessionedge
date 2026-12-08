@@ -20,7 +20,7 @@ Mettre en veille, Hiberner, Se déconnecter, Redémarrer et Éteindre demandent 
 
 ## Prérequis
 
-DankMaterialShell 1.6.1 ou plus récent. Il devrait fonctionner sur tous les compositeurs pris en charge par DMS. Je l’utilise sous niri.
+DankMaterialShell 2.0.0 ou plus récent. Il devrait fonctionner sur tous les compositeurs pris en charge par DMS. Je l’utilise sous niri.
 
 ## Installation
 
